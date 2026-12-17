@@ -1214,3 +1214,223 @@ also a map of pipeline deliverability...
 
 - speculation of the dynamics of this will look like
 >>>>>>> b4d692737531a813ccc49cc0b5ce30a450d1a395
+
+
+** 12-11-2026
+
+_meeting with halcyon_
+
+
+1. Jordan Swett
+   - working w/ gas tracker
+2. Juan Afanador
+   - Customer success
+     "make use of what you pay for"
+     "dive in deeper use cases"
+
+3. Bri Madison
+   - Customer success
+     North Dallas, TX
+     - energy background
+       - NPM
+     - works under Juan
+
+/were extending # of techologies supported/
+
+discovery use cases
+- renewable energy potential model
+  - modeling ecosystem at the lab
+  - land use, interconnection costs, network upgrades for new loads
+  - system advisor model
+  - downstream look at potential energy
+    - and a time-series of energy generation potential
+      - for whatever applciation that can use that dataset
+
+- getting into natural gas
+  - fundamentall different concept fror non-renewable
+  - natural gas simulation in SAM
+- site-by-site constraints
+  - permitting constraints
+    - air-quality, environmental regulations
+- pipeline modeling
+  - treat resource access using a pipeline delivery mechanism
+  - reasonable decision-making for a possible plant size and location
+
+"where does halcyon plugs in?"
+- capital costs overall costs
+  - ATB (bit of hiccup2025-now)
+- interested in capital cost estimations
+- specific permitting documents
+- compass already scraps local regulatory documents
+- spatial components idenfication
+
+Chief data officer, alex klaessig
+- permitting
+Anna Seiple
+- utility rates and gas plant specialist
+Lillian Federico
+- utility regulation
+
+
+
+
+*standard on-boarding flow*
+- want to support multi energy use cases
+  /large load tariff tracker/
+  /gas plant tracker/
+  /.../
+
+
+
+- search
+  - RAG-based LLM
+- queries
+  - pose natural questions
+- alerts
+  - always-on monitoring
+- data grids
+
+
+"what sorta workloads do you work with or create?"
+- more focused on permitting
+- interested in informing our gas modeling assumptions
+  - to a degree a appropriate model design
+
+- add to our data repo
+- snapshots of data
+- converge to geospatial format if possible
+
+
+
+
+"What you guys need for research and we add it to the request log?"
+
+
+** 12/15/2026
+
+
+awaiting mid level resaercher offer
+
+resaercher 2 position i need to apply
+
+looking for one more intern
+
+_funding_
+
+- IESO
+- EGI
+  - disolved, reorged into analysis
+    - new programs in office
+"good for r&d (across wind and solar)"
+
+*new congress coming in*
+- getting a new budget passed
+- still plenty funds to allocate
+  -
+"natural gas and data center overlap"
+looping in travis and I for ordinances on natural gas
+
+"new concepts and proposals, also any interactions"
+- 250k extend maintenance budget (fy28, starts oct 1st 2027)
+- gas modeling expansion w/ ReEDS, 1.2 mil
+- 600k OE
+- Community Development funds, 75k projects
+  - community solar scale
+
+
+heavy quarter
+- we are delegating to new staff and I
+
+
+*victor I. FOSS4G*
+- contributing to open source
+  - dealing with technical debt vs. outsourcing technical work to open source
+
+- open data
+  - super niche dataset yuou produce
+    - super user comes around and lots of people adopt it...
+
+
+** 12/16/2026
+
+
+*revdisk management*
+- modifying code
+- test runs
+- hunting down leftovers from absentees
+  - gabe
+  - maya
+  -
+
+
+*BAAJA meeting overview*
+- rewatch
+
+- permitting reforms
+- recalibrating supply curves and land exclusions
+
+
+*meeting w/ travis*
+- energy analyst PoV of BAAJA
+  - how it will impact modeling
+    - right-of-way
+      - what does it supercede
+      - will it last?
+- struggle to get energy infra built
+  - demand has to be met
+    - demand has to exist
+      - data centers don't need to exist
+        - demand is variability is
+- large budding LNG market
+  - pump up LNG
+- demonrats believe renewable is the way to go
+
+
+_exclusions_
+- as close to as to whats happenning today
+
+- technical exclusion vs. regulatory friction
+
+"catch up on natural gas"
+- AI generated code for sample network
+- work with blendpath
+  - waiting for that funding?
+  - ...reviewing AOP
+    - gas expansion constraints
+      - co-optimization module w/ zonal granularity
+        - extend to other RTOs
+    - least cost path gas pipeline modeling
+      - integrate w/ REeDS
+    - *integrate reV gas-supply curves into REeDs*
+      - resource-adequacy model
+        - LCOEs and Capacities
+          - look at a snapshot and pull forwards/backwards in-time
+            - adjusting for cost-reduction given year
+          - pull capacity they need, look at economics of scale equation
+    - *collect and refine data for pipeline DB*
+      -
+
+    - *improve route and local cost modeling*
+      - take last years work and improve it
+        - network upgrades
+    - *enhance reV gas supply curves*
+      -
+
+
+*adressing rev-gas now*
+- max delivery implementation options for rev-gas
+
+- reV competitive sorting
+  - building a plant sees all available interconnections
+    - checking next connection to it
+      - downgrade capacity
+        - once capacity's exhausted
+          - next connection bracket
+            - maintain technical potential
+              - too costly connect get artificailly high numbers
+
+- gasModels for initial pressure margins
+  - worst-case demand day (peak winter/summer day)
+  - used exogeneously and not integrated with reV
+
+"technical potential is centered on capacity"

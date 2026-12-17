@@ -54,3 +54,629 @@
 - 0:00:00 ::
 
 - enjoy programming
+
+
+** 11/20/2026
+
+*megacorp practicum*
+
+- 0:00:00 ::
+
+- finish first suggested experiment run
+- radar charts for suitable attributes
+- decouple code and simplify procedure
+- write documentation github pages
+
+*gds harness project*
+
+- 0:00:31 ::
+
+- loop
+  - design
+
+- tools and actions
+  - tool use
+  - action system
+
+- context
+
+- research agent memory
+
+- evaluation framework
+  - develop geospatial agent benchmark evaluation
+    - axis spatial
+  - develop data science benchmark evaluation
+    - dabstep
+    - kramabench
+
+*rev disk management*
+
+- 0:00:00 :: 0:00:43 ::
+
+- 0:46:26 ::
+
+- remove intermediate files for absentees
+  - gabe zuckerman
+    - revdisk job submit
+  - luke lavin
+  - jane lockshin
+  - katy schneider
+- remove intermediate files from crerp/wrf_rev
+
+
+*one.el website*
+
+- 0:00:00 ::
+
+- enjoy programming
+
+** 11/21/2026
+
+*megacorp practicum*
+
+- 0:00:00 ::
+
+- 0:00:03 ::
+
+- 0:31:07 :: baseline (2021-2023)
+
+- 4:31:52 :: stopped
+
+
+- finish first suggested experiment w/ a dry run
+  - done, running 2021-2023 experiments (agg=parent, stratify=None)
+
+- radar charts for suitable attributes
+- decouple code and simplify procedure
+- write documentation github pages
+
+*gds harness project*
+
+- 0:00:31 ::
+
+- loop
+  - design
+
+- tools and actions
+  - tool use
+  - action system
+
+- context
+
+- research agent memory
+
+- evaluation framework
+  - develop geospatial agent benchmark evaluation
+    - axis spatial
+  - develop data science benchmark evaluation
+    - dabstep
+    - kramabench
+
+*rev disk management*
+
+- 0:00:00 :: 0:00:43 ::
+
+- 0:46:26 ::
+
+- remove intermediate files for absentees
+  - gabe zuckerman
+    - revdisk job submit
+  - luke lavin
+  - jane lockshin
+  - katy schneider
+- remove intermediate files from crerp/wrf_rev
+
+
+*one.el website*
+
+- 0:00:00 ::
+
+- enjoy programming
+
+
+
+** 11/25/2026
+
+*megacorp practicum*
+
+
+- 0:31:07 :: baseline (2021-2023)
+
+- 4:31:52 :: stopped
+
+
+- finish first suggested experiment w/ a dry run
+  - done, running 2021-2023 experiments (agg=parent, stratify=None)
+    - ran 2021-2025, 2023-2025 as well
+
+- radar charts for suitable attributes
+- decouple code and simplify procedure
+- write documentation github pages
+
+*gds harness project*
+
+- 0:00:31 ::
+
+- loop
+  - design
+
+- tools and actions
+  - tool use
+  - action system
+
+- context
+
+- research agent memory
+
+- evaluation framework
+  - develop geospatial agent benchmark evaluation
+    - axis spatial
+  - develop data science benchmark evaluation
+    - dabstep
+    - kramabench
+
+*rev disk management*
+
+- 0:00:00 :: 0:00:43 ::
+
+- 0:46:26 ::
+
+- remove intermediate files for absentees
+  - gabe zuckerman
+    - revdisk job submit
+  - luke lavin
+  - jane lockshin
+  - katy schneider
+- remove intermediate files from crerp/wrf_rev
+
+
+*one.el website*
+
+- 0:00:00 ::
+
+- enjoy programming
+
+** 11/26/2026
+
+*megacorp practicum*
+
+
+- 0:31:07 :: baseline (2021-2023)
+
+- 4:31:52 :: stopped
+
+
+- finish first suggested experiment w/ a dry run
+  - done, running 2021-2023 experiments (agg=parent, stratify=None)
+    - ran 2021-2025, 2023-2025 as well
+      - and feature audit
+- radar charts for suitable attributes
+- decouple code and simplify procedure
+- write documentation github pages
+
+*gds harness project*
+
+- 0:00:31 ::
+
+- loop
+  - design
+
+- tools and actions
+  - tool use
+  - action system
+
+- context
+
+- research agent memory
+
+- evaluation framework
+  - develop geospatial agent benchmark evaluation
+    - axis spatial
+  - develop data science benchmark evaluation
+    - dabstep
+    - kramabench
+
+*rev disk management*
+
+- 0:00:00 :: 0:00:43 ::
+
+- 0:46:26 ::
+
+- remove intermediate files for absentees
+  - gabe zuckerman
+    - revdisk job submit
+  - luke lavin
+  - jane lockshin
+  - katy schneider
+- remove intermediate files from crerp/wrf_rev
+
+
+*one.el website*
+
+- 0:00:00 ::
+
+- enjoy programming
+- chronology yearly table
+
+
+** 11/27/2026
+
+*megacorp practicum*
+
+
+- 0:31:07 :: baseline (2021-2023)
+
+- 4:31:52 :: stopped
+
+
+- finish first suggested experiment w/ a dry run
+  - done, running 2021-2023 experiments (agg=parent, stratify=None)
+    - ran 2021-2025, 2023-2025 as well
+      - and feature audit
+- radar charts for suitable attributes
+- decouple code and simplify procedure
+- write documentation github pages
+
+*gds harness project*
+
+- 0:00:31 ::
+
+
+- agent engineering divided into:
+  - architecture & system design
+  - training examples, demonstrations, context, and datasets
+  - the evaluation mechanism and agent metrics
+
+- workflow vs. agent
+  - code instructs steps vs. LLM generate steps
+
+- design agent anatomy
+  - LLM core
+  - planning and reasoning
+  - memory
+  - tools
+  - environment
+
+- develop agent design patterns, loops, and scaffolds necessary for geospatial data science
+
+- tool use and function calling
+  - toolformer
+  - gorilla
+  - toolLLM
+  - MCP
+  - skills
+
+
+- agent memory
+  - memGPT
+  -
+
+
+- evaluation framework
+  - develop geospatial agent benchmark evaluation
+    - axis spatial
+  - develop data science benchmark evaluation
+    - dabstep
+    - kramabench
+
+*rev disk management*
+
+- 0:00:00 :: 0:00:43 ::
+
+- 0:46:26 ::
+
+- remove intermediate files for absentees
+  - gabe zuckerman
+    - revdisk job submit
+  - luke lavin
+  - jane lockshin
+  - katy schneider
+- remove intermediate files from crerp/wrf_rev
+
+
+*one.el website*
+
+- 0:00:00 ::
+
+- enjoy programming
+- chronology yearly table
+
+
+
+** 11/28/2026
+
+*megacorp practicum*
+
+
+- 0:31:07 :: baseline (2021-2023)
+
+- 4:31:52 :: stopped
+
+
+- finish first suggested experiment w/ a dry run
+  - done, running 2021-2023 experiments (agg=parent, stratify=None)
+    - ran 2021-2025, 2023-2025 as well
+      - and feature audit
+  - running HGB on 2021-2026 experiments
+- radar charts for suitable attributes
+- decouple code and simplify procedure
+- write documentation github pages
+
+*gds harness project*
+
+- 0:00:31 ::
+
+
+- agent engineering divided into:
+  - architecture & system design
+  - training examples, demonstrations, context, and datasets
+  - the evaluation mechanism and agent metrics
+
+- workflow vs. agent
+  - code instructs steps vs. LLM generate steps
+
+- design agent anatomy
+  - LLM core
+  - planning and reasoning
+  - memory
+  - tools
+  - environment
+
+- develop agent design patterns, loops, and scaffolds necessary for geospatial data science
+
+- tool use and function calling
+  - toolformer
+  - gorilla
+  - toolLLM
+  - MCP
+  - skills
+
+
+- agent memory
+  - memGPT
+  -
+
+
+- evaluation framework
+  - develop geospatial agent benchmark evaluation
+    - axis spatial
+  - develop data science benchmark evaluation
+    - dabstep
+    - kramabench
+
+*rev disk management*
+
+- 0:00:00 :: 0:00:43 ::
+
+- 0:46:26 ::
+
+- remove intermediate files for absentees
+  - gabe zuckerman
+    - revdisk job submit
+  - luke lavin
+  - jane lockshin
+  - katy schneider
+- remove intermediate files from crerp/wrf_rev
+
+
+*one.el website*
+
+- 0:00:00 ::
+
+- enjoy programming
+- chronology yearly table
+
+
+
+** 11/29/2026 - 12/5/2026
+
+
+
+*megacorp practicum*
+
+- completed presentation
+- mediocre at best
+
+*gds harness project*
+
+- completed in my sleep pretty much
+- less than mediocre presentation
+- lets finish report by monday?
+
+*julia REPL recursive language model*
+
+- lets minimally extend the prime-agent RLM for the julia-mcp
+  - ermmm lets circle back to this
+- instead lets clean up the minimal version and contrast with prime-agent's runtime
+
+
+
+
+*rev disk management*
+
+- maintainance for future users is required
+- also a need for continuining running calls
+- based alerts on disk quota
+
+*one.el website*
+
+- 0:00:00 ::
+
+- enjoy programming
+- chronology yearly table
+
+-
+
+
+
+
+** 12/5/2026 - 12/8/2026
+
+meanwhile
+- christmas family time
+- car serviced
+
+*rev disk management*
+
+- maintainance for future users is required
+- also a need for continuining running calls
+- based alerts on disk quota
+
+*rev gas halycon meeting*
+- still waiting on a new laptop
+
+
+
+*julia REPL recursive language model*
+
+- lets minimally extend the prime-agent RLM for the julia-mcp
+  - ermmm lets circle back to this
+- instead lets clean up the minimal version and contrast with prime-agent's runtime
+
+
+- okok we start this out from scratch in python
+
+
+
+*geonemo for AMD GPUs*
+- ...
+
+
+
+*peppi project*
+- check up on arrow-jl and peppi-rs
+
+- continue building model training and RL policies
+
+
+
+*one.el website*
+
+- 0:00:00 ::
+
+- enjoy programming
+- chronology yearly table
+  - lol i deleted it
+
+- note the one.org file
+
+- lets go ahead and decide how to get this served under a url im happy with
+
+  - ok well i got setup for actions on codeberg
+
+- started a setup for hosting a rasp pi
+  - thats where we will pick back up
+
+
+** 12/9/2026
+
+*one.el website*
+
+- cyber sec issues with rasp pi?
+
+
+
+*family cybersec*
+- ...
+
+
+*julia REPL recursive language model*
+
+- lets minimally extend the prime-agent RLM for the julia-mcp
+  - ermmm lets circle back to this
+- instead lets clean up the minimal version and contrast with prime-agent's runtime
+
+
+- okok we start this out from scratch in python
+
+
+
+*geonemo for AMD GPUs*
+- ...
+
+
+
+*peppi project*
+- check up on arrow-jl and peppi-rs
+
+- continue building model training and RL policies
+
+
+** 12/14/2026
+
+really quiet 5 days
+
+wrapping up graduation. looking to followup exiting the program
+
+*one.el website*
+
+- cyber sec issues with rasp pi?
+
+
+
+*family cybersec*
+- ...
+
+
+*julia REPL recursive language model*
+
+- lets minimally extend the prime-agent RLM for the julia-mcp
+  - ermmm lets circle back to this
+- instead lets clean up the minimal version and contrast with prime-agent's runtime
+
+
+- okok we start this out from scratch in python
+
+
+- this is really never had any definitive end goal
+  - its a matter of time before someone does something similar (or not)
+
+
+*recursive language model for geospatial data science*
+- I was thinking augmenting the REPL environment
+  - Geospatial data format action || VLM (insetad of LLM) response given geo data file
+    - e.g.
+      1. inital query to language model
+         1. GeoPackage stores textual and geospatial context
+            || recursion!
+            a. sub-query+sub-context (+ geo data)
+               _act_
+               a. language model
+               b. vision-language model
+                  - vision data
+                    - e.g. land use, elevation, satellite imagery, earth observation embeddings, etc.
+                  - tabular data
+                    - e.g. features over irregular geographical regions
+         *OR*
+            a. sub-query+sub-context (+ geo data)
+               _code_
+               a. language model
+      2. final response and/or final map
+
+*geonemo for AMD GPUs*
+- ...
+
+
+
+*peppi project*
+- check up on arrow-jl and peppi-rs
+- continue building model training and RL policies
+
+
+*Halcyon Gas AI*
+- neat product using LLM APIs to query their data product
+  - most useful for permitting details for different gas plants
+  - still working on geospatial coordination of points of interconnection (to the gas pipelines)
+
+
+*NLR rev gas exclusions*
+- compare gNATSGO vs. SSURGO, etc.
+  - maybe seek new data source or earth observation dataset
+
+*NLR rev gas prototype*
+- hop back into julia and get the baseline working
+  - update CONUS revgas map for new Julia module
+  - GeoStats.jl tables and plots in sample notebook using Julia module
+
+
+** 12/15/2026 - 12/16/2026
