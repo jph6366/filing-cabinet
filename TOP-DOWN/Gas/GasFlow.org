@@ -4,6 +4,7 @@
 
 ** General Flow Equation
 
+
 steady flow of gas in a pipe is derived from Bernoulli's equation
 - since pressure decreases along the pipe in the direction of flow
   - because of the loss of pressure head to overcome friction
@@ -429,6 +430,7 @@ $\frac{\partial \Delta p_b}{\partial p_{n_1}} \cdot \Delta p_{n_1} + \frac{\part
 
 *** Compressors
 
+**** BlendPATH
 - In *BlendPATH*'s pipeline network model, compressors are represented as a branch connecting the compressor's inlet and outlet nodes
   - modeling compressors to estimate compressor shaft work and to determine shaft compression station capacity
   - model inputs include gas mixture's thermodynamic properties at the compressor inlet and outlet and the mass flow rate of the gas being compressed
@@ -457,10 +459,11 @@ $\frac{\partial \Delta p_b}{\partial p_{n_1}} \cdot \Delta p_{n_1} + \frac{\part
               - where $x = ln(W_{shaft})$, and $W_{shaft}$ is in units of kilowatts
 
               
-
+**** GasModels.jl
 - In *GasModels*
 
 
+**** Pandapipes
 - *Pandapipes* does not model compressors?
 
 

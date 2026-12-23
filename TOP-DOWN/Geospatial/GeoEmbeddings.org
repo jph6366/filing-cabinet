@@ -1,0 +1,8 @@
+#+title: Geo Embeddings
+
+
+https://geoembeddings.org/
+
+
+1. https://cloudnativegeo.org/blog/2026/04/geo-embeddings-sprint-march-2026/
+2. https://cloudnativegeo.org/blog/2026/12/geo-embeddings-sprint-zurich-recap/

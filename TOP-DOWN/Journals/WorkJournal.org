@@ -679,4 +679,191 @@ wrapping up graduation. looking to followup exiting the program
   - GeoStats.jl tables and plots in sample notebook using Julia module
 
 
-** 12/15/2026 - 12/16/2026
+** 12/15/2026 - 12/18/2026
+
+reviewing this week
+- back in action w/ new work laptop
+  - setting up and learning macOS
+
+- thinking about job
+  - competition for researcher II ?
+  - backup role?
+
+- AI showcase to GDS group
+  - ensure job security
+  - motivate gds-harness
+
+
+*one.el website*
+
+- cyber sec issues with rasp pi?
+
+*geonemo for AMD GPUs*
+- ...
+
+*family cybersec*
+- ...
+
+
+*julia REPL recursive language model*
+- I think I would like to julia-ify the RLM setup, and benchmark it against Pythonic RLM
+  - this includes creating a minimal version
+  - julia-mcp vs. julia-native?
+
+
+*recursive language model for geospatial data science*
+- I was thinking augmenting the REPL environment
+  - Geospatial data format action || VLM (insetad of LLM) response given geo data file
+    - e.g.
+      1. inital query to language model
+         1. GeoPackage stores textual and geospatial context
+            || recursion!
+            a. sub-query+sub-context (+ geo data)
+               _act_
+               a. language model
+               b. vision-language model
+                  - vision data
+                    - e.g. land use, elevation, satellite imagery, earth observation embeddings, etc.
+                  - tabular data
+                    - e.g. features over irregular geographical regions
+         *OR*
+            a. sub-query+sub-context (+ geo data)
+               _code_
+               a. language model
+      2. final response and/or final map
+
+
+
+*peppi project*
+- check up on arrow-jl and peppi-rs
+- continue building model training and RL policies
+
+
+*Halcyon Gas AI*
+- exploratory phased
+
+*NLR rev gas exclusions*
+- determine the experiment phase
+
+- discover embeddings
+  - overlay with SSURGO/gNATSGO?
+
+- BAAJA shakes things up
+
+*NLR rev gas prototype*
+- running setup
+
+*NLR rev gas blendpath and reeds integration*
+
+- new funding for more work
+
+- reaching the floor to start this will be key for at least keeping me hired for this year
+
+** 12/19/2026
+
+- lazy day. lots of rest
+
+- end of day journal
+
+
+*one.el website*
+
+- cyber sec issues with rasp pi?
+
+*geonemo for AMD GPUs*
+- ...
+
+*family cybersec*
+- ...
+
+
+*julia REPL recursive language model*
+- I think I would like to julia-ify the RLM setup, and benchmark it against Pythonic RLM
+  - this includes creating a minimal version
+  - julia-mcp vs. julia-native?
+
+
+*recursive language model for geospatial data science*
+- I was thinking augmenting the REPL environment
+  - Geospatial data format action || VLM (insetad of LLM) response given geo data file
+    - e.g.
+      1. inital query to language model
+         1. GeoPackage stores textual and geospatial context
+            || recursion!
+            a. sub-query+sub-context (+ geo data)
+               _act_
+               a. language model
+               b. vision-language model
+                  - vision data
+                    - e.g. land use, elevation, satellite imagery, earth observation embeddings, etc.
+                  - tabular data
+                    - e.g. features over irregular geographical regions
+         *OR*
+            a. sub-query+sub-context (+ geo data)
+               _code_
+               a. language model
+      2. final response and/or final map
+
+
+
+*peppi project*
+- check up on arrow-jl and peppi-rs
+- continue building model training and RL policies
+
+
+*Halcyon Gas AI*
+- exploratory phased
+
+*NLR rev gas exclusions*
+- determine the experiment phase
+
+- discover embeddings
+  - overlay with SSURGO/gNATSGO?
+
+- BAAJA shakes things up
+
+*NLR rev gas prototype*
+- running setup
+
+*NLR rev gas blendpath and reeds integration*
+
+- new funding for more work
+
+- reaching the floor to start this will be key for at least keeping me hired for this year
+** 12/20/2026
+
+christmas approaching
+
+another lazy sunday
+
+
+** 12/21/2026
+
+lock-in christmas work week
+
+
+
+
+
+*Halcyon Gas AI*
+- exploratory phased
+
+*NLR rev gas exclusions*
+- determine the experiment phase
+
+- discover embeddings
+  - overlay with SSURGO/gNATSGO?
+
+- BAAJA shakes things up
+
+*NLR rev gas prototype*
+- running setup
+
+- if we get funding we use more sophisticated standards for revgas attributes
+  - stand-in for now
+
+*NLR rev gas blendpath and reeds integration*
+
+- new funding for more work
+
+- reaching the floor to start this will be key for at least keeping me hired for this year

@@ -1,0 +1,99 @@
+#+title: Baaja
+
+
+* BAAJA Overview
+
+
+
+- overview by adjunct professor at Colorado University
+
+- reviewing timelines & processes
+  - for getting infrastructure developed
+    /delays stem from underfunding, local opposition, incomplete applications/
+    /deadlines and exemptions bypass scietific critique, weaken tribal consultation, and ignore pollution/
+
+- post-permit litigation & regulatory constraints
+  - risk of construction delays or permit revocations
+    /holding federal agencies accountable for unlawful approvals/
+
+- grid bottlenecks & data center power demand
+  - aging electric grid and backlogged generator interconnection queues
+    /regional utility resistance and poor planning cause interconnection backlogs/
+
+- energy costs & supply chain constraints
+  - the deployment of domestic energy production & transmission
+    - is slowed down by regulatory barriers
+      /long-term affordability requires accelerating clean energy while phasing out fossil fuels/
+
+
+
+_energy system federal laws affecting permitting_
+- 1920 federal water power act
+  - renamed in 1938 to federal power act
+- 1955, 1970, 1977 clear air act
+- 1966 national historical perservation act
+- 1969 national environmental policy act
+- 1972 federal water poll. (control act ammendment)
+- 1973 endangered species act
+- 1977 clean water act, overrode water poll act
+- 1983 nuclear regulatory commission auth act
+- 1990 clean air act (acid rain ammendment)
+- 2015 FAST act
+- 2021 investment & jobs act
+- 2025 budget reconcilation bill
+- 2026 bipartisan american affordability and jobs act
+
+
+*constitutional authority for federal intervention in permitting energy facilties*
+- interstate commerce clause
+- property clause
+- supremacy clause
+  - grants federal power over confliting state or local blocks
+- legislative and executive vesting clauses
+- take care clause
+- necessary and proper clause
+
+
+_permitting specific changes in BAAJA_
+1. agency review & consultation timelines
+   - transmission & pipeline developers
+     - managing multi-agency sequential approval
+   - utility-scale renewable & geothermal developers
+     - on federal lands
+   - federal & state permitting agencies
+     - bound by enforceable clocks
+2. jurisdictional & review triggers
+   - electric utilities
+     - reconductoring lines or deploying grid-enhancing technologies in existing corridors
+   - oil & gas & geothermal operators
+     - in Western split-estate basins (e.g colorado, wyoming, new mexico)
+   - tribal nations & environmental groups
+     - monitoring scope of consultation
+3. agency capacity & digital infrastructure funding authorization
+   - federal field offices managing staffing bottlenecks
+     - USFWS, BLM, USFS, FERC
+   - state & tribal historic preservation offices
+     - handling consultation volume
+   - FAST-41 project sponsors
+     - tracking interagency milestones
+
+4. permit & environmental document lifespans
+   - baseload power plant operators (gas, nuclear, hydro), refineries, & industrial facilities
+     - holding NPDES permits
+   - DOE & BLM planners
+     - conducting regional/programmatic renewable or transmission corridor reviews
+5. post-issuance permit durability
+   - offshore wind developers
+   - LNG terminal, pipeline, & critical mineral devlopers
+   - infrastructure debt & private equity leaders
+6. substantial deference to agencies
+   - agencies reduce defensive paperwork
+   - judges clarity and codification of judicial precedent
+
+
+*system modeling*
+- recalibrating spatial supply curves
+  - land exclusions & geothermal
+- lowering financing costs & risk premiums in the ATB
+- integrating incoming EIA data on hyperscale data center load & rate design
+- shift scenario design from federal permitting delays to other barriers
